@@ -10,6 +10,12 @@ A portable AI skill for geographically checked arrival animations, branded email
 
 *The demo above uses a fictional illustrated location. It demonstrates presentation and route animation, not a verified real-world navigation route. Production guides use your own verified location and approved brand template. The displayed navigation labels are illustrative.*
 
+## 3D imagery reference: Google Earth Studio
+
+[![Official Google Earth Studio showcase preview](https://www.google.com/earth/studio/assets/static/images/standalone-video-poster.png)](https://www.google.com/earth/studio/)
+
+*Official showcase preview from [Google Earth Studio](https://www.google.com/earth/studio/), linked from Google's website. This is a third-party visual reference, not an output of this skill, and is excluded from this repository's MIT license. Google and applicable imagery-provider rights remain with their respective owners. No endorsement or affiliation is implied.*
+
 ## What the workflow covers
 
 - Verify the actual entrance, pickup or parking coordinate and nearby landmarks.
