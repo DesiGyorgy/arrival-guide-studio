@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arrival Guide Studio"
+  short_description: "Animated arrival guides with branded email delivery"
+  default_prompt: "Use $arrival-guide-studio to create an accurate animated arrival guide and a branded email test draft for my business."

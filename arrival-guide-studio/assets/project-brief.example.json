@@ -1,0 +1,7 @@
+{
+  "business": {"name": "Example Business", "language": "en", "brandTemplate": null},
+  "arrival": {"latitude": null, "longitude": null, "coordinateSource": null, "entranceVerified": false, "landmark": null, "approaches": []},
+  "creative": {"width": 1080, "height": 1350, "fps": 30, "durationSeconds": 12, "autoAnimateInEmail": true},
+  "email": {"testRecipient": null, "gifBudgetMB": 8, "approvedTemplatePath": null, "sendApproved": false},
+  "evidence": {"approvedMaster": null, "draftUrl": null, "mobileTest": null, "unresolved": []}
+}
